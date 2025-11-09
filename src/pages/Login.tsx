@@ -70,7 +70,7 @@ const Login: React.FC = () => {
           <Box textAlign="center" mb={4}>
             <FavoriteIcon sx={{ fontSize: 40, color: ACCENT_COLOR, mb: 1 }} />
             <Typography variant="h5" fontWeight="bold">
-              OrganLife
+              Love, Organ
             </Typography>
             <Typography variant="body2" color="text.secondary">
               Welcome back! Please sign in to continue.

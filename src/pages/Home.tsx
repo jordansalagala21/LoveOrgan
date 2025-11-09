@@ -85,7 +85,7 @@ const Home: React.FC = () => {
                 backgroundClip: "text",
               }}
             >
-              OrganLife
+              Love, Organ
             </Typography>
           </Stack>
 
@@ -226,7 +226,7 @@ const Home: React.FC = () => {
               fontSize: { xs: "1rem", md: "1.25rem" },
             }}
           >
-            OrganLife bridges the gap between donors and recipients with
+            Love, Organ bridges the gap between donors and recipients with
             compassion, transparency, and technology — making every donation
             safer and more personal.
           </Typography>
@@ -312,7 +312,7 @@ const Home: React.FC = () => {
                 backgroundClip: "text",
               }}
             >
-              What Makes OrganLife Different
+              What Makes Love, Organ Different
             </Typography>
             <Typography
               variant="body1"
@@ -962,7 +962,7 @@ const Home: React.FC = () => {
                   backgroundClip: "text",
                 }}
               >
-                OrganLife
+                Love, Organ
               </Typography>
             </Box>
           </Stack>
@@ -973,8 +973,8 @@ const Home: React.FC = () => {
               fontSize: "0.95rem",
             }}
           >
-            © {new Date().getFullYear()} OrganLife — Built with ❤️ for those who
-            give and those who hope.
+            © {new Date().getFullYear()} Love, Organ — Built with ❤️ for those
+            who give and those who hope.
           </Typography>
         </Container>
       </Box>
